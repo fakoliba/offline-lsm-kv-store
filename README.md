@@ -14,7 +14,7 @@ This repository is a standalone Python project. It uses the Python standard libr
 
 ## Design boundaries
 
-- Use a small, documented binary record format with CRC32 validation.
+- Use a documented binary record format with CRC32 validation.
 - Keep a clear separation between the WAL, in-memory table, run reader, Bloom filter, sparse index, and compaction code.
 - Use a single storage level and explicit compaction to keep the implementation understandable.
 - Treat an acknowledged write as durable only after the defined sync boundary.
